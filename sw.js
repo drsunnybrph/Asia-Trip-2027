@@ -1,6 +1,6 @@
 /* Asia 2027 — offline cache (cache-first, runtime). Upload alongside the HTML.
    v2: purges old caches on activate so the previous (unencrypted) page is evicted. */
-const CACHE = 'asia2027-a3b7f17';
+const CACHE = 'asia2027-b8a75d1';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys()
